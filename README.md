@@ -1,10 +1,10 @@
-# EVE Aktivität
+# SENECA NEXUS
 
 [English](#english) · [Deutsch](#deutsch) · [Latest release](https://github.com/DiamondSeneca/eve-aktivitaet/releases/latest)
 
 ## English
 
-EVE Aktivität is a Windows desktop app for EVE Online players who manage multiple characters. Compare income across your fleet, plan planetary production, find equipment and track nearby threats from one place.
+SENECA NEXUS is a Windows desktop app for EVE Online players who manage multiple characters. Compare income across your fleet, plan planetary production, find equipment and track nearby threats from one place.
 
 ### Features
 
@@ -33,19 +33,19 @@ The interface and built-in help are available in English and German. The app che
 ### Download and setup
 
 1. Open the [latest release](https://github.com/DiamondSeneca/eve-aktivitaet/releases/latest) and download the Windows x64 ZIP under **Assets**.
-2. Extract the entire ZIP into a new folder and run `EveActivity.Desktop.exe`. The .NET runtime is included.
+2. Extract the entire ZIP into a new folder and run `SENECA NEXUS.exe`. The .NET runtime is included.
 3. Try the sample data, or configure your EVE developer application in the connection settings and sign in with each character through EVE SSO.
 4. Open **Check ESI scopes** to review permissions, then select **Refresh all assets** in Assets Finder to load storage locations.
 
 The app stores character data and sign-in credentials locally. You can connect up to three characters for free.
 
-EVE Aktivität is an independent community tool. EVE Online and its trademarks and game content belong to CCP Games or their respective owners.
+SENECA NEXUS is an independent community tool. EVE Online and its trademarks and game content belong to CCP Games or their respective owners.
 
 ---
 
 ## Deutsch
 
-EVE Aktivität ist eine Windows-Desktop-App für EVE Online mit mehreren Charakteren. Vergleiche die Einnahmen deiner Piloten, plane die planetare Produktion, finde Ausrüstung und behalte Gefahren in der Umgebung im Blick.
+SENECA NEXUS ist eine Windows-Desktop-App für EVE Online mit mehreren Charakteren. Vergleiche die Einnahmen deiner Piloten, plane die planetare Produktion, finde Ausrüstung und behalte Gefahren in der Umgebung im Blick.
 
 ### Funktionen
 
@@ -74,10 +74,10 @@ Oberfläche und integrierte Hilfe sind auf Deutsch und Englisch verfügbar. Die 
 ### Download und Einrichtung
 
 1. Öffne das [aktuelle Release](https://github.com/DiamondSeneca/eve-aktivitaet/releases/latest) und lade unter **Assets** das Windows-x64-ZIP herunter.
-2. Entpacke das gesamte ZIP in einen neuen Ordner und starte `EveActivity.Desktop.exe`. Die .NET-Laufzeit ist enthalten.
+2. Entpacke das gesamte ZIP in einen neuen Ordner und starte `SENECA NEXUS.exe`. Die .NET-Laufzeit ist enthalten.
 3. Probiere die Beispieldaten aus oder richte unter **EVE-Verbindung** deine EVE-Developer-App ein und melde jeden Charakter über EVE SSO an.
 4. Prüfe unter **ESI-Scopes prüfen** die Freigaben und wähle im Assets Finder **Alle Assets aktualisieren**, um die Lagerorte zu laden.
 
 Die App speichert Charakterdaten und Anmeldungen lokal. Bis zu drei verbundene Charaktere sind kostenlos.
 
-EVE Aktivität ist ein unabhängiges Community-Tool. EVE Online und zugehörige Marken und Spielinhalte gehören CCP Games beziehungsweise den jeweiligen Rechteinhabern.
+SENECA NEXUS ist ein unabhängiges Community-Tool. EVE Online und zugehörige Marken und Spielinhalte gehören CCP Games beziehungsweise den jeweiligen Rechteinhabern.
